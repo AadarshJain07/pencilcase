@@ -1,0 +1,19 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temp files
+*.log
+*.tmp
+*.bak
+
+# Environment & local secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Editor directories
+.vscode/
+.idea/

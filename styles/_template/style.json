@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "id": "replace-with-slug",
+  "name": "Replace With Style Name",
+  "status": "draft",
+  "version": "0.1.0",
+  "summary": "One concise sentence describing the style's visual soul and structural identity.",
+  "selection": {
+    "best_for": [],
+    "avoid_for": [],
+    "tone_tags": [],
+    "energy_level": "balanced",
+    "density": "balanced"
+  },
+  "compatibility": {
+    "pairs_well_with": [],
+    "use_caution_with": [],
+    "avoid_with": []
+  },
+  "aesthetics": {
+    "palette_strategy": "",
+    "typography_strategy": "",
+    "layout_strategy": "",
+    "motion_character": ""
+  },
+  "accessibility_notes": [],
+  "anti_patterns": []
+}
