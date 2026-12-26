@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "id": "swiss-typographic",
+  "name": "Swiss / International Typographic",
+  "status": "draft",
+  "version": "0.1.0",
+  "summary": "Mathematical grid discipline, flush-left neo-grotesk clarity, asymmetric balance, hairline rules, and one surgical accent color.",
+  "selection": {
+    "best_for": [
+      "design studios and architecture practices",
+      "developer documentation and technical products",
+      "museums, galleries, and cultural institutions",
+      "data-heavy indexes, directories, and annual reports"
+    ],
+    "avoid_for": [
+      "whimsical children's experiences",
+      "nostalgic handcrafted boutiques needing warmth",
+      "dark cinematic entertainment launches"
+    ],
+    "tone_tags": ["precise", "objective", "structured", "rational", "modernist", "crisp"],
+    "energy_level": "balanced",
+    "density": "balanced"
+  },
+  "compatibility": {
+    "pairs_well_with": ["editorial-magazine", "minimalist", "brutalist"],
+    "use_caution_with": ["doodle-hand-drawn", "neo-futuristic", "retro-vintage", "dark-atmospheric"],
+    "avoid_with": ["collage-scrapbook", "storybook-illustrated", "organic-playful"]
+  },
+  "aesthetics": {
+    "palette_strategy": "High-contrast warm off-white or pure white ground, true black ink, cool neutral greys for metadata, and exactly one primary/signal accent (e.g., vermilion, cobalt, or Swiss yellow).",
+    "typography_strategy": "Single neo-grotesk family across disciplined weight and size jumps, flush-left rag-right body copy, tight display tracking, tabular numerals for indices and data.",
+    "layout_strategy": "Visible or strongly implied 12-column mathematical grid with exposed horizontal/vertical hairline rules, asymmetric column spans, and deliberate open cells.",
+    "motion_character": "Mechanical, crisp, zero-bounce easing (e.g., cubic-bezier(0.2, 0, 0, 1)) with instant structural clarity."
+  },
+  "accessibility_notes": [
+    "Maintain strict WCAG AA+ contrast between true black/charcoal ink and pale ground; avoid low-contrast grey body captions.",
+    "Never let signal-red or yellow accents carry body text directly unless contrast exceeds 4.5:1.",
+    "Preserve reading order when asymmetric grid cells collapse into a single column on narrow viewports."
+  ],
+  "anti_patterns": [
+    "Centering headlines and symmetry-locking every section, which defeats asymmetric grid tension.",
+    "Wrapping every list item in a soft rounded card with drop shadows instead of using hairline rules and grid alignment.",
+    "Adding decorative gradients, glassmorphism, or multiple competing accent colors."
+  ]
+}

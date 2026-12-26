@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "id": "minimalist",
+  "name": "Minimalist",
+  "status": "draft",
+  "version": "0.1.0",
+  "summary": "Architectural negative space, extreme typographic precision, quiet tonal palettes, and absolute removal of non-essential chrome.",
+  "selection": {
+    "best_for": [
+      "luxury objects, ceramics, and industrial design",
+      "independent architects, photographers, and writers",
+      "calm focus apps and personal knowledge tools",
+      "quiet brand flagships that let imagery speak"
+    ],
+    "avoid_for": [
+      "playful youth or entertainment portals",
+      "data-dense trading or operations consoles",
+      "maximalist zines or festival promos needing high energy"
+    ],
+    "tone_tags": ["calm", "quiet", "architectural", "intentional", "pure", "timeless"],
+    "energy_level": "quiet",
+    "density": "airy"
+  },
+  "compatibility": {
+    "pairs_well_with": ["swiss-typographic", "editorial-magazine", "dark-atmospheric"],
+    "use_caution_with": ["organic-playful", "retro-vintage", "neo-futuristic", "doodle-hand-drawn"],
+    "avoid_with": ["collage-scrapbook", "brutalist", "storybook-illustrated"]
+  },
+  "aesthetics": {
+    "palette_strategy": "Ultra-restrained monochrome or warm stone palette (90% neutral canvas, 8% ink/structure, at most 2% whisper-quiet accent).",
+    "typography_strategy": "Refined grotesque or quiet serif with impeccable spacing, balanced measure, and subtle hierarchy through size and tone rather than heavy decoration.",
+    "layout_strategy": "Expansive negative space, single dominant focal point per viewport, clean optical alignment, and zero visual clutter.",
+    "motion_character": "Near-imperceptible, unhurried opacity and subtle position settles (cubic-bezier(0.25, 0.1, 0.25, 1))—stillness is the default."
+  },
+  "accessibility_notes": [
+    "Avoid overly pale grey body text—whisper-quiet aesthetics must still meet 4.5:1 WCAG AA contrast.",
+    "Ensure icon-only or ultra-sparse navigation remains clearly discoverable and labeled for screen readers.",
+    "Keep interactive links and buttons visibly distinguishable without forcing users to hunt via hover."
+  ],
+  "anti_patterns": [
+    "Mistaking empty, unfinished, or low-contrast pages for intentional minimalism.",
+    "Adding unnecessary icon boxes, glowing accents, or repetitive marketing sections.",
+    "Using ultra-thin font weights (100–200) that disappear on standard monitors."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "id": "editorial-magazine",
+  "name": "Editorial / Magazine",
+  "status": "draft",
+  "version": "0.1.0",
+  "summary": "Publication-grade storytelling driven by expressive serif/sans tension, asymmetric spreads, generous margins, and deliberate reading rhythm.",
+  "selection": {
+    "best_for": [
+      "online magazines, journals, and essays",
+      "fashion, food, travel, and lifestyle brands",
+      "case-study portfolios and creative agencies",
+      "long-form product storytelling and launch monographs"
+    ],
+    "avoid_for": [
+      "dense real-time admin dashboards",
+      "arcade or toy-like web apps",
+      "utility calculators needing instant minimal chrome"
+    ],
+    "tone_tags": ["literary", "refined", "curated", "intelligent", "cultured", "expressive"],
+    "energy_level": "balanced",
+    "density": "balanced"
+  },
+  "compatibility": {
+    "pairs_well_with": ["swiss-typographic", "minimalist", "doodle-hand-drawn", "retro-vintage"],
+    "use_caution_with": ["dark-atmospheric", "collage-scrapbook", "brutalist", "organic-playful"],
+    "avoid_with": ["neo-futuristic"]
+  },
+  "aesthetics": {
+    "palette_strategy": "Warm archival paper grounds (ivory, alabaster, newsprint cream), deep charcoal/espresso ink, fine warm-grey rules, and restrained editorial ink accents (burgundy, forest, ink blue, ochre).",
+    "typography_strategy": "High-contrast display serif (often paired with expressive italics) contrasted against crisp neutral sans or mono utility metadata, drop caps, pull quotes, and strict readable measure.",
+    "layout_strategy": "Multi-column magazine spreads alternating full-bleed photography, narrow essay columns with side marginalia, staggered image captions, and rhythmic pacing shifts.",
+    "motion_character": "Measured, quiet paper-settling ease (smooth deceleration, gentle image reveals, no bouncy springs)."
+  },
+  "accessibility_notes": [
+    "Keep long-form reading columns between 55ch and 70ch with generous line-height (1.6–1.75) for effortless scanning.",
+    "Ensure thin high-contrast serif hairlines remain legible by avoiding ultra-light weights at small body sizes.",
+    "Keep text off busy photographic areas; place captions cleanly below or beside imagery with clear contrast."
+  ],
+  "anti_patterns": [
+    "Using the exact same centered stacked section layout repeated down the page with a serif font pasted on top.",
+    "Dropping massive white headlines over un-scrimmed photography so legibility collapses.",
+    "Overloading the page with SaaS badge pills, pricing cards, and icon grids that break publication tone."
+  ]
+}

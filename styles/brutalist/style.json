@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "id": "brutalist",
+  "name": "Brutalist",
+  "status": "draft",
+  "version": "0.1.0",
+  "summary": "Unapologetic raw structure, stark high contrast, exposed borders, oversized colliding typography, and anti-corporate honesty.",
+  "selection": {
+    "best_for": [
+      "independent music labels, venues, and cultural collectives",
+      "experimental developers, designers, and indie creators",
+      "manifestos, zines, and activist campaigns",
+      "bold streetwear, art books, and creative tooling"
+    ],
+    "avoid_for": [
+      "gentle wellness, healthcare, or mindfulness apps",
+      "children's storybooks",
+      "conservative corporate finance requiring calm reassurance"
+    ],
+    "tone_tags": ["raw", "bold", "confrontational", "honest", "punk", "unapologetic"],
+    "energy_level": "bold",
+    "density": "dense"
+  },
+  "compatibility": {
+    "pairs_well_with": ["swiss-typographic", "doodle-hand-drawn", "collage-scrapbook", "experimental-artistic"],
+    "use_caution_with": ["editorial-magazine", "neo-futuristic", "dark-atmospheric", "retro-vintage"],
+    "avoid_with": ["minimalist", "storybook-illustrated", "organic-playful"]
+  },
+  "aesthetics": {
+    "palette_strategy": "Stark flat primaries or acid highlights clashing intentionally against pure black (#000), stark white (#FFF), or concrete grey (#D9D9D9). Zero gradients, zero soft tints.",
+    "typography_strategy": "Oversized heavy grotesque or condensed display type paired with raw monospace or crisp system UI defaults; aggressive scale jumps and tight leading.",
+    "layout_strategy": "Exposed thick borders (2px–4px solid black), hard offset box shadows (4px–8px solid, 0 blur), broken grid overlaps, full-bleed marquee strips, and sharp 0px corners.",
+    "motion_character": "Instantaneous, snappy, zero-easing mechanical flips, hard offset button presses, and purposeful raw immediacy."
+  },
+  "accessibility_notes": [
+    "High contrast is natural in brutalism, but double-check neon/acid highlights so text never sits on vibrating low-contrast pairings (e.g., red text on pure blue).",
+    "Avoid flashing, rapid strobing, or endlessly jittering text animations that trigger vestibular discomfort.",
+    "Keep interactive links and buttons clearly scannable despite unconventional layouts."
+  ],
+  "anti_patterns": [
+    "Mistaking broken UX, overlapping unreadable text, and horizontal overflow for artistic brutalism.",
+    "Softening corners, adding drop-shadow blur, or sneaking in pastel SaaS gradients.",
+    "Using brutalist styling randomly on calm content without a clear voice or attitude."
+  ]
+}
