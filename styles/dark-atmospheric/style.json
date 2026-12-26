@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "id": "dark-atmospheric",
+  "name": "Dark / Atmospheric",
+  "status": "draft",
+  "version": "0.1.0",
+  "summary": "Cinema-grade luminance control, moody tonal depth, restrained warm/cool lighting, subtle surface grain, and quiet emotional gravity.",
+  "selection": {
+    "best_for": [
+      "film, photography, sound design, and music releases",
+      "luxury watches, automotive, architecture, and night hospitality",
+      "developer tools and creative software desiring moody focus",
+      "sci-fi, mystery, and narrative games or exhibitions"
+    ],
+    "avoid_for": [
+      "sunny daytime children's learning platforms",
+      "bright cheerful bakery/community sites",
+      "high-brightness clinical medical forms"
+    ],
+    "tone_tags": ["moody", "cinematic", "deep", "quiet", "nocturnal", "dramatic"],
+    "energy_level": "quiet",
+    "density": "airy"
+  },
+  "compatibility": {
+    "pairs_well_with": ["minimalist", "editorial-magazine", "neo-futuristic"],
+    "use_caution_with": ["swiss-typographic", "brutalist", "storybook-illustrated"],
+    "avoid_with": ["organic-playful", "doodle-hand-drawn", "collage-scrapbook"]
+  },
+  "aesthetics": {
+    "palette_strategy": "Rich layered dark neutrals (deep obsidian, charcoal slate, warm espresso black—avoid flat #000000 everywhere), crisp soft-white ink (never harsh pure #FFF glare), and ONE restrained atmospheric light accent (amber, moonlight blue, emerald, or silver).",
+    "typography_strategy": "Refined editorial serif or crisp geometric/neo-grotesk display with poised generous tracking, paired with calm medium-contrast sans body copy and delicate monospace timecodes/specs.",
+    "layout_strategy": "Theatrical pacing: deep dark margins, spotlighted photography emerging cleanly from shadow, subtle luminance stepping between planes, and uncluttered focal moments.",
+    "motion_character": "Slow, cinematic, light-emerging ease (measured opacity fades, subtle spotlight reveals, quiet stillness)."
+  },
+  "accessibility_notes": [
+    "Keep secondary/muted grey text strictly ≥ 4.5:1 against dark surfaces—dark-mode sites frequently fail contrast with dim #444/#555 captions.",
+    "Avoid glaring pure #FFFFFF body paragraphs on pure #000000 black, which can cause halation; use soft off-white (#ECEAE4) on deep charcoal (#0E0E10).",
+    "Ensure thin borders and focus states stay clearly visible against dark backgrounds."
+  ],
+  "anti_patterns": [
+    "Defaulting to the cliché AI-startup palette of #0F172A navy + purple/pink/cyan glowing neon blobs.",
+    "Using blurry glassmorphic cards stacked over loud radial gradients with zero photographic craft.",
+    "Crushing contrast with dim dark-grey text on slightly darker grey panels."
+  ]
+}

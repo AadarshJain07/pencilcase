@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "id": "organic-playful",
+  "name": "Organic / Playful",
+  "status": "draft",
+  "version": "0.1.0",
+  "summary": "Tactile softness, sculptural curves, buoyant rhythm, sunlit joyful color blocks, and approachable human energy.",
+  "selection": {
+    "best_for": [
+      "consumer wellness, food, beverage, and lifestyle brands",
+      "friendly SaaS products, community platforms, and learning apps",
+      "botanical, eco, and sustainable goods",
+      "playful events, podcasts, and creative studios"
+    ],
+    "avoid_for": [
+      "austere legal, defense, or enterprise security portals",
+      "razor-sharp architectural minimalism",
+      "moody dark horror or thriller entertainment"
+    ],
+    "tone_tags": ["warm", "joyful", "tactile", "friendly", "fresh", "optimistic"],
+    "energy_level": "expressive",
+    "density": "balanced"
+  },
+  "compatibility": {
+    "pairs_well_with": ["doodle-hand-drawn", "storybook-illustrated", "collage-scrapbook"],
+    "use_caution_with": ["editorial-magazine", "minimalist", "retro-vintage"],
+    "avoid_with": ["swiss-typographic", "brutalist", "neo-futuristic", "dark-atmospheric"]
+  },
+  "aesthetics": {
+    "palette_strategy": "Warm cream or sunlit linen base paired with ripe, botanical, or clay-inspired happy color blocks (matcha, tangerine, butter, lilac, terracotta, sky) grounded by deep espresso/charcoal ink.",
+    "typography_strategy": "Plump, friendly rounded display sans or bouncy serif paired with crisp approachable humanist sans body copy; relaxed tracking and generous soft leading.",
+    "layout_strategy": "Curved section transitions (gentle waves/arches), pillowy rounded shapes (20px–40px & pills), asymmetric staggered photo masks, and lively alternating color bands.",
+    "motion_character": "Buoyant, squishy, rubber-ball spring physics (subtle overshoot on hovers and taps, never sluggish or jittery)."
+  },
+  "accessibility_notes": [
+    "Avoid white text on bright butter yellow, mint, or peach surfaces—always ground pastel/bright fills with deep espresso or charcoal ink (≥ 4.5:1).",
+    "Keep playful curved containers structured internally so text lines never collide with rounded corners.",
+    "Respect prefers-reduced-motion by removing bouncy spring overshoots and floating bob animations."
+  ],
+  "anti_patterns": [
+    "Using random purple-blue corporate gradients with generic blobby 'tech illustrations' and calling it organic.",
+    "Making every corner pill-shaped with no contrast in scale or hierarchy so the page feels like melted marshmallows.",
+    "Over-saturating 6 rainbow colors in a single viewport with zero breathing room."
+  ]
+}

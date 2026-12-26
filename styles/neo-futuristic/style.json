@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "id": "neo-futuristic",
+  "name": "Neo-futuristic",
+  "status": "draft",
+  "version": "0.1.0",
+  "summary": "Engineered technical precision, clean kinetic geometry, crisp HUD-inspired structure, and forward-looking clarity without cliché cyberpunk neon.",
+  "selection": {
+    "best_for": [
+      "aerospace, robotics, hardware, and deep-tech startups",
+      "modern developer platforms, audio/synth tools, and IDEs",
+      "spatial computing, industrial design, and architectural innovation",
+      "forward-looking research labs and interactive launches"
+    ],
+    "avoid_for": [
+      "cozy artisan bakeries, antique shops, or warm literary journals",
+      "children's storybook experiences",
+      "nostalgic heritage brands"
+    ],
+    "tone_tags": ["engineered", "precise", "kinetic", "sleek", "technical", "forward"],
+    "energy_level": "bold",
+    "density": "balanced"
+  },
+  "compatibility": {
+    "pairs_well_with": ["dark-atmospheric", "minimalist", "swiss-typographic"],
+    "use_caution_with": ["brutalist", "experimental-artistic"],
+    "avoid_with": ["retro-vintage", "storybook-illustrated", "organic-playful", "doodle-hand-drawn", "collage-scrapbook", "editorial-magazine"]
+  },
+  "aesthetics": {
+    "palette_strategy": "Anodized cool greys, brushed titanium/off-white OR deep carbon matte, precision hairline rules, and one high-clarity optical signal accent (electric lime, signal orange, ice cyan, or laser cobalt).",
+    "typography_strategy": "Technical neo-grotesk or extended geometric display paired with crisp monospace telemetry, coordinates, tabular figures, and calibrated tight leading.",
+    "layout_strategy": "Modular precision blueprint grid with crosshair corner ticks, chamfered/beveled or ultra-crisp 2px–6px panels, exposed coordinates/indices, and asymmetric technical framing.",
+    "motion_character": "Calibrated servo/optical precision—snappy acceleration, crisp micro-detents, smooth linear sweeps, zero cartoon bounce."
+  },
+  "accessibility_notes": [
+    "Keep technical monospace telemetry readable (≥ 12px and ≥ 4.5:1 contrast); avoid ultra-tiny dimmed HUD labels.",
+    "Ensure glowing/signal accents never carry low-contrast text on bright or translucent surfaces.",
+    "Respect prefers-reduced-motion by disabling scanlines, sweeping beams, and animated telemetry tickers."
+  ],
+  "anti_patterns": [
+    "Resorting to cheesy cyberpunk clichés: hot pink + cyan neon rain, glitch text, and unreadable sci-fi display fonts.",
+    "Filling the screen with meaningless fake terminal numbers and spinning wireframe spheres that add zero clarity.",
+    "Reusing generic rounded SaaS cards with purple gradient borders and calling it 'futuristic'."
+  ]
+}

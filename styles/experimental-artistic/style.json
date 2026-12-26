@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "id": "experimental-artistic",
+  "name": "Experimental / Artistic",
+  "status": "draft",
+  "version": "0.1.0",
+  "summary": "Gallery-grade creative risk-taking featuring unconventional spatial composition, expressive typography, inventive navigation, and bold conceptual cohesion.",
+  "selection": {
+    "best_for": [
+      "digital art exhibitions, festivals, and biennales",
+      "avant-garde creative directors, filmmakers, and musicians",
+      "experimental web agencies and interactive showcases",
+      "limited-edition cultural launches and concept monographs"
+    ],
+    "avoid_for": [
+      "mission-critical checkout flows or enterprise ERP software",
+      "strict accessibility-constrained government forms",
+      "everyday utilitarian productivity apps needing instant familiarity"
+    ],
+    "tone_tags": ["avant-garde", "conceptual", "provocative", "gallery", "bold", "inventive"],
+    "energy_level": "expressive",
+    "density": "airy"
+  },
+  "compatibility": {
+    "pairs_well_with": ["editorial-magazine", "brutalist", "dark-atmospheric"],
+    "use_caution_with": ["collage-scrapbook", "neo-futuristic", "minimalist", "swiss-typographic"],
+    "avoid_with": ["organic-playful", "storybook-illustrated", "doodle-hand-drawn", "retro-vintage"]
+  },
+  "aesthetics": {
+    "palette_strategy": "Decisive conceptual palette—either extreme gallery monochrome with one startling pigment slash, or unexpected sculptural color tension (e.g., cobalt + oxblood + bone, chartreuse + deep plum).",
+    "typography_strategy": "Unconventional typographic voice: variable-width display shifts, ultra-tight or extreme-wide tracking, vertical/edge-aligned labels, or intentional pairing of brutal display with whisper-small captions.",
+    "layout_strategy": "Non-linear spatial framing: unconventional navigation anchors, full-viewport sculptural chapters, asymmetric edge bleed, overlapping typographic planes, and intentional emptiness.",
+    "motion_character": "Art-directed choreography—bespoke transitions, fluid variable-font shifts, smooth scroll-linked composition changes, always respectful of reduced motion."
+  },
+  "accessibility_notes": [
+    "Unconventional design must still remain navigable: provide clear focus states, skip links, and an obvious way to reach primary content/navigation.",
+    "Avoid flashing patterns, rapid strobe effects, or forced scroll hijacking that traps users.",
+    "Maintain ≥ 4.5:1 contrast for essential readable copy and navigation controls."
+  ],
+  "anti_patterns": [
+    "Confusing random broken UX, unreadable text, and messy clutter with genuine art direction.",
+    "Copying the same trendy WebGL blob or spinning torus for every 'creative' project with no conceptual link.",
+    "Making users fight impossible mystery navigation just to read an artist statement or contact email."
+  ]
+}

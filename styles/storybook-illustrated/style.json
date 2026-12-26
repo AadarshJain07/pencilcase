@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "id": "storybook-illustrated",
+  "name": "Storybook / Illustrated",
+  "status": "draft",
+  "version": "0.1.0",
+  "summary": "A complete illustrated visual world built with narrative framing, warm literary typography, atmospheric depth, and chapter-based pacing.",
+  "selection": {
+    "best_for": [
+      "children's apps, games, and interactive fiction",
+      "independent bookshops, publishers, and authors",
+      "educational journeys and museum storytelling",
+      "boutique hospitality, cafes, and craft brands with strong lore"
+    ],
+    "avoid_for": [
+      "high-frequency financial tools or analytics dashboards",
+      "clinical enterprise B2B software",
+      "minimalist technical API documentation"
+    ],
+    "tone_tags": ["enchanting", "narrative", "warm", "imaginative", "cozy", "whimsical"],
+    "energy_level": "expressive",
+    "density": "balanced"
+  },
+  "compatibility": {
+    "pairs_well_with": ["organic-playful", "editorial-magazine", "retro-vintage"],
+    "use_caution_with": ["doodle-hand-drawn", "collage-scrapbook", "dark-atmospheric"],
+    "avoid_with": ["brutalist", "swiss-typographic", "neo-futuristic", "minimalist"]
+  },
+  "aesthetics": {
+    "palette_strategy": "Gouache and watercolor-inspired harmony—warm parchment/linen grounds, deep storybook ink (midnight teal, sepia, forest), and rich sunlit accents (marigold, sage, dusty rose, sky).",
+    "typography_strategy": "Classic warm literary serif for narrative voice and chapter headings, paired with gentle humanist sans for UI controls and decorative dropped initials/chapter numerals.",
+    "layout_strategy": "Illustrated stage framing: full-bleed layered scenes (sky, midground, foreground props), chapter dividers, ornate framed vignettes, and gentle scroll-based narrative progression.",
+    "motion_character": "Unhurried, theatrical pop-up-book ease with gentle layered depth, drifting clouds/dust motes (subtle), and warm page transitions."
+  },
+  "accessibility_notes": [
+    "Keep narrative text cleanly separated on solid parchment plates or high-contrast scrims—never directly over detailed illustrations.",
+    "Provide clear, concise alt text describing scene illustrations and mark purely atmospheric layers aria-hidden=\"true\".",
+    "Honor prefers-reduced-motion by keeping parallax and floating decorative motion static."
+  ],
+  "anti_patterns": [
+    "Using flat generic corporate vector blobs and calling it 'illustrated storytelling'.",
+    "Clashing uncoordinated illustration styles (e.g., glossy 3D icons next to flat clip-art and watercolor textures).",
+    "Burying navigation and actions inside cryptic visual puzzles that frustrate usability."
+  ]
+}

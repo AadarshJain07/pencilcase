@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "id": "retro-vintage",
+  "name": "Retro / Vintage",
+  "status": "draft",
+  "version": "0.1.0",
+  "summary": "Period-grounded typography, archival print palettes, honest physical wear, and timeless graphic craft—never hollow nostalgia clichés.",
+  "selection": {
+    "best_for": [
+      "heritage brands, coffee roasters, vinyl shops, and diners",
+      "independent film festivals, cultural archives, and museums",
+      "craft beverages, apparel, and barbershops",
+      "nostalgic creative studios and editorial monographs"
+    ],
+    "avoid_for": [
+      "bleeding-edge AI infrastructure or quantum computing docs",
+      "ultra-minimalist clinical health dashboards",
+      "modern spatial AR interfaces needing sterile neutrality"
+    ],
+    "tone_tags": ["nostalgic", "heritage", "warm", "crafted", "archival", "timeless"],
+    "energy_level": "balanced",
+    "density": "balanced"
+  },
+  "compatibility": {
+    "pairs_well_with": ["editorial-magazine", "collage-scrapbook", "storybook-illustrated"],
+    "use_caution_with": ["swiss-typographic", "doodle-hand-drawn", "organic-playful", "brutalist"],
+    "avoid_with": ["neo-futuristic", "minimalist"]
+  },
+  "aesthetics": {
+    "palette_strategy": "Commit to one coherent era's ink palette (e.g., 1950s–70s warm parchment, burnt sienna, avocado/olive, mustard, navy; OR 1930s broadsheet sepia/burgundy)—slightly muted, never pure digital RGB.",
+    "typography_strategy": "Era-faithful display pairing (slab serif, condensed wood-type, vintage serif, or mid-century geometric) anchored by crisp book serif or clean grotesque body text and tracked uppercase badges.",
+    "layout_strategy": "Print-derived symmetry/asymmetry: double-ruled outer frames, badge crests, catalog columns, vintage tabular menus/schedules, and clean compartmentalized ink boxes.",
+    "motion_character": "Weighted analog mechanics—crisp shutter clicks, mechanical presses, and calm fade/slide settles without glossy sci-fi zooms."
+  },
+  "accessibility_notes": [
+    "Avoid overly distressed or eroded grunge fonts for body copy or buttons; reserve weathered character strictly for large display headlines.",
+    "Verify muted sepia, mustard, and olive accents still achieve ≥ 4.5:1 contrast against cream/parchment grounds.",
+    "Ensure film-grain or halftone overlays remain faint (≤ 5% opacity) so text stays crisp."
+  ],
+  "anti_patterns": [
+    "Mashing together 1920s Art Deco, 1950s diner chrome, 1980s neon synthwave, and 1990s Windows UI in the same design.",
+    "Cranking paper grain and sepia filters so high the page looks muddy and hard to read.",
+    "Using modern rounded SaaS cards with purple gradients and slapping one 'retro badge' in the hero."
+  ]
+}

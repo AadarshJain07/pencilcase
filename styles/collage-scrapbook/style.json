@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "id": "collage-scrapbook",
+  "name": "Collage / Scrapbook",
+  "status": "draft",
+  "version": "0.1.0",
+  "summary": "Layered cut-paper depth, mixed-media juxtaposition, zine energy, taped ephemera, and curated tactile tension.",
+  "selection": {
+    "best_for": [
+      "indie music, fashion, film, and cultural zines",
+      "creative portfolios, moodboards, and art collectives",
+      "community archives, travel journals, and photography projects",
+      "youthful expressive brands wanting unmistakable personality"
+    ],
+    "avoid_for": [
+      "strict enterprise compliance or banking platforms",
+      "quiet distraction-free reading tools",
+      "dense spreadsheet/analytics interfaces"
+    ],
+    "tone_tags": ["eclectic", "tactile", "zine", "curated", "layered", "expressive"],
+    "energy_level": "expressive",
+    "density": "dense"
+  },
+  "compatibility": {
+    "pairs_well_with": ["doodle-hand-drawn", "brutalist", "organic-playful", "retro-vintage"],
+    "use_caution_with": ["editorial-magazine", "experimental-artistic", "storybook-illustrated"],
+    "avoid_with": ["swiss-typographic", "minimalist", "neo-futuristic"]
+  },
+  "aesthetics": {
+    "palette_strategy": "Aged paper/kraft/newsprint base layered with contrasting torn-paper scraps, matte ink black, masking-tape ivory, and selective vivid cutout accents (stamp red, sticker yellow, cobalt, halftone grey).",
+    "typography_strategy": "Intentional mixed-media pairing: chunky cut-out display headlines, classic typewriter/monospace captions, and clean readable sans for primary navigation and long body blocks.",
+    "layout_strategy": "Deliberate z-index layering, overlapping cutouts, masking-tape strips, paper-edge tears, gentle varied rotations (-4deg to 4deg), and ticket/stamp/Polaroid clusters anchored to clear reading zones.",
+    "motion_character": "Crisp physical paper placement—snappy lifts, subtle angle straightening on hover, and tactile z-index surfacing without dizzying spinning."
+  },
+  "accessibility_notes": [
+    "Keep core body copy on solid, uncluttered paper scraps with high contrast (≥ 4.5:1)—never sprawl paragraphs across layered photos.",
+    "Verify overlapping decorative stickers/tape never block links, buttons, or text selection on any viewport size.",
+    "Flatten excessive overlapping rotations on narrow mobile screens so content remains effortlessly readable."
+  ],
+  "anti_patterns": [
+    "Dumping random uncurated stickers, rotated boxes, and clashing fonts until the page becomes unreadable chaos.",
+    "Using blurry SaaS drop shadows instead of crisp, tight cut-paper shadows mimicking real physical thickness.",
+    "Letting overlapping layers cover interactive buttons or cause horizontal overflow."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "id": "doodle-hand-drawn",
+  "name": "Doodle / Hand-drawn",
+  "status": "draft",
+  "version": "0.1.0",
+  "summary": "Intentional hand-inked strokes, imperfect geometry, sketchbook composition, playful margin annotations, and human warmth.",
+  "selection": {
+    "best_for": [
+      "indie makers, illustrators, and creative educators",
+      "playful note-taking, journaling, or brainstorming tools",
+      "artisan cafes, bakeries, workshops, and craft brands",
+      "personal digital gardens and quirky portfolios"
+    ],
+    "avoid_for": [
+      "high-stakes enterprise banking or legal compliance portals",
+      "ultra-sleek aerospace or precision hardware showcases",
+      "dense financial trading terminals"
+    ],
+    "tone_tags": ["human", "playful", "tactile", "curious", "approachable", "sketchbook"],
+    "energy_level": "expressive",
+    "density": "balanced"
+  },
+  "compatibility": {
+    "pairs_well_with": ["editorial-magazine", "brutalist", "organic-playful", "collage-scrapbook"],
+    "use_caution_with": ["swiss-typographic", "minimalist", "retro-vintage", "storybook-illustrated"],
+    "avoid_with": ["neo-futuristic", "dark-atmospheric"]
+  },
+  "aesthetics": {
+    "palette_strategy": "Warm sketchbook paper ground (cream, off-white, faint graph/dot tint), rich charcoal or fountain-pen ink outlines, and 2–3 marker/highlighter accent washes.",
+    "typography_strategy": "Expressive hand-lettered or quirky rounded display font paired with a clean, highly readable humanist sans or cozy serif for body copy, plus handwritten marginalia accents.",
+    "layout_strategy": "Notebook-inspired composition with freeform-yet-ordered sections, gentle rotations (-2deg to 2deg), hand-drawn SVG dividers, circled callouts, and directional ink arrows.",
+    "motion_character": "Snappy, papery, slightly bouncy frame-by-frame charm (subtle wobble on hover, SVG stroke draw-on cues, crisp stamped presses)."
+  },
+  "accessibility_notes": [
+    "Keep body text in a clean, crisp readable font—reserve handwritten/script fonts strictly for short headings, labels, and margin notes.",
+    "Verify marker-highlighter accent backgrounds maintain ≥ 4.5:1 contrast beneath dark ink text.",
+    "Mark decorative doodle SVGs with aria-hidden=\"true\" so screen readers stay focused on content."
+  ],
+  "anti_patterns": [
+    "Setting long body paragraphs in messy cursive or comic fonts that exhaust readers.",
+    "Using perfectly symmetrical vector borders and generic SaaS cards with one random squiggle pasted in the corner.",
+    "Scattering random floating doodles everywhere until every section loses visual hierarchy."
+  ]
+}
