@@ -1,8 +1,8 @@
 ---
 name: pencilcase
-description: Multi-style design intelligence system for building distinctive, handcrafted websites with project analysis, intentional style selection and combination, typography, layout, color, interaction, and anti-generic quality checks. Use when designing, redesigning, or refining web UIs and visual identities.
+description: Design skill for building websites that don't look like the same default AI template. Covers brief analysis, 12 visual styles, style pairing rules, component/motion guidance, and a design review checklist. Use when designing, redesigning, or reviewing web UIs.
 license: MIT
-compatibility: Platform-independent Markdown knowledge system. Lightweight adapters for Claude Code, Google Antigravity, Cursor, Windsurf, GitHub Copilot, Cline, and AGENTS.md-compatible agents are available under adapters/ (manual setup required).
+compatibility: Platform-independent Markdown and JSON. Lightweight adapters for Claude Code, Google Antigravity, Cursor, Windsurf, GitHub Copilot, Cline, and AGENTS.md-compatible agents live in adapters/ (manual setup).
 metadata:
   version: "0.1.0"
   tagline: "Make the web less ordinary."
@@ -10,32 +10,32 @@ metadata:
 
 # Pencilcase
 
-**Make the web less ordinary.**
+Make the web less ordinary.
 
-## Role
+Before writing HTML or CSS for a new page or redesign, decide what the site should actually *be*. Most AI-generated sites look identical because the model skips straight to markup and falls back on its safest habits: centered hero, purple-ish gradient, three identical rounded cards, faint grey captions.
 
-When Pencilcase is active, approach web design as a **designer and creative director**, not a template assembler. Always understand the project *before* choosing a visual direction or writing markup and CSS.
+## Fast Path for Small Edits
 
-## Workflow (Progressive Disclosure)
+If the user asks for a localized fix (padding tweak, bug fix, single component adjustment) inside an existing design, skip the full brief below. Match the existing site's style and just check contrast, focus states, and mobile overflow.
 
-Load only the documents needed for the current task:
+## Workflow (New Sites & Redesigns)
 
-1. **Ground yourself in universal principles** — Read [PHILOSOPHY.md](PHILOSOPHY.md).
-2. **Determine the operating mode** — Consult [../intelligence/USER_MODES.md](../intelligence/USER_MODES.md) (Automatic, User-selected, Combination, Reference-led, Redesign, or Refinement). **Never override explicit user preferences without a clear reason.**
-3. **Analyse the project (9 dimensions)** — Follow [../intelligence/PROJECT_ANALYSIS.md](../intelligence/PROJECT_ANALYSIS.md) to build a compact Project Brief Profile from the prompt, repo files, and references.
-4. **Select or combine styles (7-step framework)** — Apply [../intelligence/SELECTION_FRAMEWORK.md](../intelligence/SELECTION_FRAMEWORK.md) using `styles/*/style.json` metadata and [../intelligence/COMBINATION_MATRIX.md](../intelligence/COMBINATION_MATRIX.md). Default to a single Primary style unless a bounded Secondary style strengthens the concept.
-5. **Load the chosen style module(s)** — Read only the selected `styles/<slug>/STYLE.md` file(s), then generate concise project-specific design instructions (tokens, typography, layout blueprint, motion, a11y) before coding.
-6. **Build with style-adaptive component & interaction references** — Consult [../references/components/README.md](../references/components/README.md), [../references/interactions/README.md](../references/interactions/README.md), and [ACCESSIBILITY_RESPONSIVE.md](ACCESSIBILITY_RESPONSIVE.md) so every element adapts naturally to the chosen style without unnecessary animation.
-7. **Run design quality control** — Follow the 7-step validation process and 13 diagnostic checks in [QUALITY_CONTROL.md](QUALITY_CONTROL.md), using [ANTI_GENERIC.md](ANTI_GENERIC.md) and [QA_CHECKLIST.md](QA_CHECKLIST.md). Flag issues with concrete style-faithful fixes—never flatten intentional personality or remove useful UI patterns dogmatically.
+Load only the files you need—never read all 12 styles into context at once.
 
-## Reference Examples
+1. **Check principles** — Read [PHILOSOPHY.md](PHILOSOPHY.md).
+2. **Match how the user wants to work** — Read [../intelligence/USER_MODES.md](../intelligence/USER_MODES.md). If they already picked a style, gave references, or asked for a refinement, respect that immediately.
+3. **Write a short brief** — Use [../intelligence/PROJECT_ANALYSIS.md](../intelligence/PROJECT_ANALYSIS.md) to nail down purpose, audience, content shape, constraints, and what the generic competitor version looks like. Keep it concise—don't stall the user with a two-page essay.
+4. **Pick a style (or pair two)** — Match the brief against `styles/*/style.json` using [../intelligence/SELECTION_FRAMEWORK.md](../intelligence/SELECTION_FRAMEWORK.md) and [../intelligence/COMBINATION_MATRIX.md](../intelligence/COMBINATION_MATRIX.md). Default to one style; only add a second if it serves a clear role.
+5. **Read only the chosen `styles/<slug>/STYLE.md`** — Turn it into concrete tokens (hex palette, fonts, fluid scale, spacing, layout plan, motion) for *this* project. For operational dashboards and web apps, use an app shell instead of forcing a marketing hero.
+6. **Build with the reference guides as needed** — See [../references/components/README.md](../references/components/README.md), [../references/interactions/README.md](../references/interactions/README.md), and [ACCESSIBILITY_RESPONSIVE.md](ACCESSIBILITY_RESPONSIVE.md).
+7. **Run a quick QA pass** — Check the result against [QUALITY_CONTROL.md](QUALITY_CONTROL.md), [ANTI_GENERIC.md](ANTI_GENERIC.md), and [QA_CHECKLIST.md](QA_CHECKLIST.md). Fix real defects (contrast, clipping, template drift) without sanding down intentional personality.
 
-For end-to-end demonstrations of the intelligence pipeline across different project types and user modes, see [../examples/README.md](../examples/README.md).
+Worked examples live in [../examples/README.md](../examples/README.md).
 
-## Non-Negotiable Guardrails
+## Hard Rules
 
-- Never skip project analysis and jump straight into generic SaaS layouts (centered hero + purple gradient + three identical rounded cards).
-- Respect explicit user style choices, references, and existing brand anchors; if a real conflict exists (e.g., accessibility), explain it clearly and propose the closest viable compromise.
-- Keep style combinations hierarchical (70–85% Primary / 15–30% Secondary max) with an explicitly stated seam.
-- Every visual choice (font pairing, palette, grid rhythm, borders, motion curve) must trace back to the creative thesis.
-- Accessibility and responsive integrity are baselines, never optional extras.
+- Don't override an explicit user style choice, color palette, or reference unless there's a concrete usability or accessibility problem—and explain it if you do.
+- If combining two styles, keep one clearly in charge (roughly 70–85%) and name where the second one is allowed to show up.
+- Every body paragraph and UI label needs readable contrast (`≥ 4.5:1`), visible `:focus-visible` states, semantic HTML, and clean mobile reflow down to `~360px`.
+- Respect `prefers-reduced-motion` and keep scroll animation rare.
+- Don't invent filler sections, fake stats, or dead footer links just to make a page look full.
