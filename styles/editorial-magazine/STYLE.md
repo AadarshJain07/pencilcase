@@ -32,8 +32,8 @@ Visual identity pillars:
 
 ## 4. Typography
 
-- **Display serif:** High-contrast transitional or editorial serif (`Playfair Display`, `Instrument Serif`, `Newsreader`, `Fraunces`, `Cormorant Garamond`). Leverage *true italics* for emphasis, subtitles, and pull quotes.
-- **Body copy:** Highly legible text serif (`Source Serif 4`, `Lora`, `Newsreader`) **or** clean humanist sans (`Inter`, `DM Sans`, `Work Sans`) at `1.0625rem`–`1.125rem` with `line-height: 1.65`.
+- **Display serif:** High-contrast transitional or editorial serif (`Playfair Display`, `Instrument Serif`, `Newsreader`, `Cormorant Garamond`, `Gloock`). Leverage *true italics* for emphasis, subtitles, and pull quotes.
+- **Body copy:** Highly legible text serif (`Source Serif 4`, `Lora`, `Gelasio`) **or** clean neutral sans (`Public Sans`, `Work Sans`, `Instrument Sans`) at `1.0625rem`–`1.125rem` with `line-height: 1.65`.
 - **Metadata / folios / kickers:** Small crisp sans or monospace (`0.75rem`, uppercase, `letter-spacing: 0.08em–0.12em`) for issue numbers, reading time, author bylines, and photo credits.
 - **Editorial flourishes:** Optional `::first-letter` drop cap spanning 2–3 lines on opening paragraphs; hanging punctuation (`hanging-punctuation: first last` where supported); balanced headlines (`text-wrap: balance`).
 
@@ -41,16 +41,14 @@ Visual identity pillars:
 
 ## 5. Color & Surface System
 
-Ground the palette in **print paper and ink**:
+**Take colours from the subject first** (e.g., sea-glass grey for coastal journalism, ink navy for politics, crisp stark white for fashion photography). These four options are starting directions—not defaults:
 
-| Role | Light Edition (Default) | Evening / Dark Edition |
-| :--- | :--- | :--- |
-| Paper surface | `#FAF8F4` (warm alabaster) or `#F4F0E8` (newsprint) | `#151412` (warm obsidian) |
-| Elevated / plate | `#F0ECE3` | `#1E1C19` |
-| Primary ink | `#1A1816` (warm charcoal) | `#F2EDE4` |
-| Secondary / caption ink | `#5A544C` (≥ 4.5:1 contrast) | `#B8B0A4` |
-| Rule / hairline | `#D8D1C5` | `#38342E` |
-| Accent (1–2 ink tones) | Oxblood `#7A1F2A`, Deep Forest `#1F4334`, Slate Blue `#22405C`, or Ochre `#9C6615` | Muted terracotta `#D47A5E` or parchment gold `#C9A461` |
+| Option | Ground | Primary Ink | Muted Ink | Rule | Accent |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Crisp Gallery Press** | `#FFFFFF` (bright coated stock) | `#121212` | `#555555` | `#DEDEDE` | Ink Blue `#1B437A` |
+| **Evening Monograph** | `#141517` (deep charcoal) | `#F0ECE4` | `#B2ACA2` | `#34363A` | Terracotta `#D47A5E` |
+| **Cool Broadsheet** | `#EEF2F5` (cool rag blue-grey) | `#171C22` | `#4E5863` | `#CBD4DC` | Crimson `#9E1F2A` |
+| **Uncoated Alabaster** | `#FAF8F4` (warm paper) | `#1A1816` | `#5A544C` | `#D8D1C5` | Deep Forest `#1F4334` |
 
 ---
 

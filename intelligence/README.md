@@ -34,8 +34,8 @@ User Prompt / Existing Repo / References
          (tokens, type, layout blueprint, motion, a11y)
                   │
                   ▼
-      6. Load Style Module(s) → Build → Anti-Generic QA
-         (styles/<slug>/STYLE.md + core/ANTI_GENERIC.md + core/QA_CHECKLIST.md)
+      6. Load Style Module(s) → Build → Quality Control
+         (styles/<slug>/STYLE.md + core/QUALITY_CONTROL.md)
 ```
 
 ---

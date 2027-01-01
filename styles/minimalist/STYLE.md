@@ -29,7 +29,7 @@ Visual identity pillars:
 
 ## 4. Typography
 
-- **Direction A (Architectural Sans):** Clean neutral neo-grotesk or humanist sans (`Inter`, `Geist`, `Satoshi`, `DM Sans`) at regular (`400`) and medium (`500`) weights—skip heavy `900` weights unless used as a single monumental moment.
+- **Direction A (Architectural Sans):** Clean neutral neo-grotesk or humanist sans (`Inter`, `Geist`, `Manrope`, `Instrument Sans`) at regular (`400`) and medium (`500`) weights—skip heavy `900` weights unless used as a single monumental moment.
 - **Direction B (Quiet Serif):** Warm literary serif (`Newsreader`, `EB Garamond`, `Lora`) paired with restrained sans metadata.
 - **Hierarchy through proportion & spacing:** Rather than screaming with bold uppercase everywhere, separate roles via calm size shifts (`display: clamp(2rem, 4.5vw, 3.5rem)`, `body: 1rem`–`1.0625rem`, `caption: 0.875rem`), subtle tracking (`-0.02em` display, `0` body), and comfortable leading (`1.65` body).
 - Keep line length strictly disciplined (`50ch`–`65ch`).
@@ -38,16 +38,14 @@ Visual identity pillars:
 
 ## 5. Color & Surface System
 
-Let **90%+ of the viewport** stay calm neutral canvas:
+**Take colours from the subject first** (e.g., brushed steel grey for industrial hardware, pure daylight white for photography, deep slate for sound). Let **90%+ of the viewport** stay calm neutral canvas:
 
-| Role | Warm Stone (Default) | Pure Gallery | Quiet Dark |
-| :--- | :--- | :--- | :--- |
-| Canvas | `#F9F8F6` | `#FFFFFF` | `#121211` |
-| Subtle surface | `#F1EFEA` | `#F5F5F5` | `#1B1B19` |
-| Primary ink | `#171614` | `#111111` | `#F1F0EC` |
-| Secondary ink | `#5B5852` (≥ 4.5:1) | `#555555` (≥ 4.5:1) | `#ABA8A0` |
-| Hairline divider | `#E4E1DA` | `#E6E6E6` | `#2B2B28` |
-| Accent (optional) | Muted olive `#4E5A47`, clay `#8C533E`, or pure ink only | Pure ink `#111111` | Soft sand `#CFC6B4` |
+| Option | Canvas | Primary Ink | Muted Ink | Hairline | Whisper Accent |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Pure Gallery** | `#FFFFFF` | `#111111` | `#555555` | `#E6E6E6` | Pure ink only |
+| **Cool Mineral** | `#F2F4F6` | `#12161B` | `#4F5A66` | `#D7DEE5` | Slate Teal `#2B5B63` |
+| **Quiet Dark** | `#111213` | `#ECEEEF` | `#A4ACB3` | `#292C2F` | Soft Silver `#BFC6CE` |
+| **Raw Plaster** | `#F6F4EF` | `#171614` | `#5B5852` | `#E1DDD5` | Clay `#8C533E` |
 
 ---
 

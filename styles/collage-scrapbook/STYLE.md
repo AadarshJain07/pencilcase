@@ -32,24 +32,22 @@ Visual identity pillars:
 
 ## 4. Typography
 
-- **Headline / cutout voice:** Punchy condensed sans, blocky slab, or playful editorial serif (`Anton`, `Syne`, `Fraunces`, `Archivo Black`) styled occasionally like **pasted paper label strips** (tight background highlight box behind individual lines or words).
+- **Headline / cutout voice:** Punchy condensed sans, blocky slab, or playful serif (`Anton`, `Syne`, `Gloock`, `Archivo Black`) styled occasionally like **pasted paper label strips** (tight background highlight box behind individual lines or words).
 - **Notes, labels & timestamps:** Classic typewriter/monospace (`Special Elite`, `Courier Prime`, `IBM Plex Mono`) for dates, catalog tags, and captions.
-- **Primary readable text:** Keep any paragraph longer than 2–3 lines in a crisp, legible sans or serif (`Work Sans`, `DM Sans`, `Source Serif 4`) on an uncluttered flat paper scrap.
+- **Primary readable text:** Keep any paragraph longer than 2–3 lines in a crisp, legible sans or serif (`Work Sans`, `Karla`, `Source Serif 4`) on an uncluttered flat paper scrap.
 
 ---
 
 ## 5. Color & Surface System
 
-Build from **physical stationery, newsprint, and printed scraps**:
+**Take colours from the subject's real ephemera first** (concert posters, transit tickets, pressed leaves, denim, darkroom contact sheets). Four distinct starting options:
 
-| Role | Default Palette | Notes |
-| :--- | :--- | :--- |
-| Background desk/board | `#EDE8DC` (warm kraft/paper) or `#1E1D1B` (dark cutting mat) | Provides contrast behind pasted white scraps |
-| Pasted white scrap | `#FDFBF6` | Main readable content cards |
-| Tinted scrap / note | `#F6E59A` (sticky yellow), `#DCE8E0` (sage slip), `#F2D5CF` (blush slip) | Always dark ink on top |
-| Primary ink | `#171614` | Rich matte print black |
-| Masking tape | `rgba(242, 234, 210, 0.78)` with subtle jagged edges | Decorative `pointer-events: none` |
-| Cutout accents | Stamp Red `#C83228`, Sticker Cobalt `#1B4FD6`, Marker Yellow `#F2C900` | Sparing high-impact punctuation |
+| Option | Desk / Board | Readable Scrap | Tinted Scrap | Accent Cutouts |
+| :--- | :--- | :--- | :--- | :--- |
+| **Dark Cutting Mat** | `#1B1F1E` (self-healing green-black) | `#F7F6F2` | `#DCE8E0` (sage) | `#F2C900`, `#FF5A36` |
+| **Cork / Studio Board** | `#E8EEF2` (cool studio wall) | `#FFFFFF` | `#FCE8C5` (manila) | `#1B4FD6`, `#D6336C` |
+| **Punk Xerox** | `#111111` (black toner) | `#FFFFFF` | `#E6E6E6` (newsprint) | `#BFFF00`, `#FF2D55` |
+| **Warm Kraft Album** | `#EDE8DC` (kraft paper) | `#FDFBF6` | `#F6E59A` (yellow slip) | `#C83228` (stamp red) |
 
 ---
 

@@ -32,7 +32,7 @@ Visual identity pillars:
 ## 4. Typography
 
 - **Choose ONE era-faithful display family:**
-  - *Mid-century / 70s warmth:* Retro soft serif (`Fraunces`, `Cooper`-style heavy serif) or geometric display (`Josefin Sans`, `Syne`).
+  - *Mid-century / 70s warmth:* Retro soft serif (`Young Serif`, `Cooper`-style heavy serif) or geometric display (`Josefin Sans`, `Syne`).
   - *Archival / Broadsheet / Catalog:* Condensed serif or bold slab (`Playfair Display`, `Bitter`, `Arvo`, `Oswald`, `Roboto Slab`).
 - **Body copy:** Highly legible text serif (`Source Serif 4`, `Libre Baskerville`, `Merriweather`) or grounded humanist sans (`Work Sans`, `IBM Plex Sans`) at `1rem–1.0625rem`, `line-height: 1.6`.
 - **Stamps, dates & catalog codes:** Tracked uppercase small sans/mono (`0.75rem`, `letter-spacing: 0.12em`), tabular numerals (`tabular-nums`), and subtle dotted leader lines for prices or specs (`Item Name .......... $12`).
@@ -41,19 +41,14 @@ Visual identity pillars:
 
 ## 5. Color & Surface System
 
-Swap pure `#FFFFFF` / `#000000` for **aged paper and matte ink**:
+**Take colours from the subject and era first** (diner teal, maritime navy, petrol station red, botanical apothecary green). Use at most **2–3 spot inks** to mimic real offset/risograph press limits:
 
-| Role | Mid-Century / 70s Warm (Example) | Archival Broadsheet (Example) |
-| :--- | :--- | :--- |
-| Paper ground | `#F4ECDC` (warm cream) | `#EFE9DC` (newsprint) |
-| Subtle panel | `#E8DCC6` (aged stock) | `#E3DBCA` |
-| Ink / border | `#241E19` (espresso ink) | `#1B1917` (printer's black) |
-| Muted ink | `#5B5044` (≥ 4.5:1) | `#544E46` |
-| Spot ink 1 | Burnt Sienna `#B54B2A` | Deep Burgundy `#6F1D24` |
-| Spot ink 2 | Olive / Forest `#3A543E` | Ink Navy `#1F354D` |
-| Highlight | Warm Mustard `#D9A136` (dark ink on top) | Aged Brass `#B8934A` (dark ink on top) |
-
-Use at most **2–3 spot inks** on top of paper + ink, mimicking real offset/risograph press limitations.
+| Option | Ground | Primary Ink | Spot Ink 1 | Spot Ink 2 |
+| :--- | :--- | :--- | :--- | :--- |
+| **Maritime Poster** | `#E8F0F2` (sea-mist stock) | `#122334` (navy ink) | `#C9412A` (signal rust) | `#2F5E6B` (slate teal) |
+| **Botanical Apothecary** | `#F1F3EC` (cool herb rag) | `#1A261E` (forest ink) | `#8A5A2B` (amber glass) | `#3A543E` (sage green) |
+| **Mid-Century Jazz** | `#16181C` (vinyl sleeve dark) | `#ECE7DB` (matte cream) | `#D96B27` (burnt orange) | `#4F8A9C` (muted cyan) |
+| **Warm Catalog** | `#F4ECDC` (aged cream) | `#241E19` (espresso ink) | `#B54B2A` (sienna) | `#D9A136` (mustard, dark ink) |
 
 ---
 

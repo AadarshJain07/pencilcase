@@ -19,5 +19,6 @@ Practical, framework-agnostic implementation guides showing how core UI elements
 | 7 | [forms.md](forms.md) | Style-matched fields, visible labels, accessible errors, mobile keyboards |
 | 8 | [footers.md](footers.md) | Purposeful closing bands & colophons instead of filler link farms |
 | 9 | [illustrations.md](illustrations.md) | Unified visual mediums, lightweight SVG hygiene, alt text & CLS prevention |
-| 10 | [backgrounds.md](backgrounds.md) | Material grounds, one-texture-max rule, zero-asset CSS grid patterns |
-| 11 | [responsive-layouts.md](responsive-layouts.md) | Mobile-first flow & graceful simplification of expressive desktop layouts |
+| 10 | [svg-and-css-art.md](svg-and-css-art.md) | Drawing the subject directly in inline SVG or pure CSS when you have no photos |
+| 11 | [backgrounds.md](backgrounds.md) | Material grounds, one-texture-max rule, zero-asset CSS grid patterns |
+| 12 | [responsive-layouts.md](responsive-layouts.md) | Mobile-first flow & graceful simplification of expressive desktop layouts |

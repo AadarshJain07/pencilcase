@@ -43,4 +43,4 @@ If a user preference creates a real risk—such as illegible contrast, severe ac
 
 ### 6. Refinement of an Existing Visual Direction
 - **Trigger:** User already has a clear style/direction they like and wants to elevate, polish, or tune it (e.g., *"Keep the warm retro look, just make it cleaner and sharper"*).
-- **Agent behavior:** **Do not replace the style.** Work *inside* the existing aesthetic—tighten typographic hierarchy, refine spacing rhythm, sharpen contrast/accessibility, remove lingering generic clichés, or elevate micro-interactions using the matching `STYLE.md` and `core/QA_CHECKLIST.md`.
+- **Agent behavior:** **Do not replace the style.** Work *inside* the existing aesthetic—tighten typographic hierarchy, refine spacing rhythm, sharpen contrast/accessibility, remove lingering generic clichés, or elevate micro-interactions using the matching `STYLE.md` and `core/QUALITY_CONTROL.md`.

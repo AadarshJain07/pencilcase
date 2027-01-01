@@ -28,5 +28,5 @@ Each visual style in Pencilcase is an **independently maintainable module** loca
 1. Copy `styles/_template/` to `styles/<your-slug>/`.
 2. Fill out `style.json` conforming strictly to [SCHEMA.md](SCHEMA.md).
 3. Author `STYLE.md` covering all 11 required sections.
-4. Set `status` to `"draft"` while testing across real briefs, then `"stable"` once verified against [../core/QA_CHECKLIST.md](../core/QA_CHECKLIST.md).
+4. Set `status` to `"draft"` while testing across real briefs, then `"stable"` once verified against [../core/QUALITY_CONTROL.md](../core/QUALITY_CONTROL.md).
 5. Update this index table.

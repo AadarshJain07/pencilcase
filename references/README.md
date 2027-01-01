@@ -4,7 +4,7 @@ The `references/` directory holds **practical, framework-agnostic implementation
 
 ## Modules
 
-- **[components/](components/README.md)** — 11 style-adaptive structural references covering navigation, heroes, typography, content sections, cards/layouts, buttons/controls, forms, footers, illustrations, backgrounds, and responsive layouts.
+- **[components/](components/README.md)** — 12 style-adaptive structural references covering navigation, heroes, typography, content sections, cards/layouts, buttons/controls, forms, footers, illustrations, SVG/CSS art, backgrounds, and responsive layouts.
 - **[interactions/](interactions/README.md)** — 4 motion & interaction guides covering scroll interactions, hover interactions, page transitions, and loading states, plus a cross-style motion timing cheat sheet.
 
 ## Design Guarantee

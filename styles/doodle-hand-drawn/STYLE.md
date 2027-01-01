@@ -33,25 +33,23 @@ Visual identity pillars:
 ## 4. Typography
 
 - **Display / headings:** Expressive marker, brush, or hand-lettered display font (`Caveat Brush`, `Patrick Hand`, `Fredoka`, `Architects Daughter`, or `Shantell Sans`) paired with confident sizing (`clamp(2.25rem, 6vw, 4.75rem)`).
-- **Body copy:** Always use a **clean, warm, readable sans or serif** (`Plus Jakarta Sans`, `DM Sans`, `Nunito Sans`, or `Lora`) at `1.0625rem` with `line-height: 1.65`. Never set paragraphs in messy handwriting!
+- **Body copy:** Always use a **clean, readable sans or serif** (`Atkinson Hyperlegible`, `Karla`, `Cabin`, or `Lora`) at `1.0625rem` with `line-height: 1.65`. Never set paragraphs in messy handwriting!
 - **Margin notes & annotations:** Small handwritten font (`Caveat`, `Kalam`, `Reenie Beanie`) at `1rem–1.15rem`, angled slightly (`-3deg` to `3deg`) beside photos, prices, or headlines with a tiny curved SVG arrow linking to the target.
 
 ---
 
 ## 5. Color & Surface System
 
-Build the palette from **paper, ink pen, and highlighter markers**:
+**Take colours from the subject first** (e.g., chalkboard green for a classroom, blueprint cyan for an engineering notebook, kraft brown for a workshop). The four options below are starting directions—not defaults:
 
-| Role | Warm Sketchbook (Default) | Subtle Dot-Grid Notebook |
-| :--- | :--- | :--- |
-| Paper ground | `#FFFDF6` (warm cream) | `#F9F7F0` |
-| Ink / stroke | `#1E1E1C` (rich graphite/black pen) | `#1B2028` (dark fountain ink) |
-| Muted ink | `#56534C` (≥ 4.5:1 contrast) | `#50565E` |
-| Highlighter wash 1 | `#FFF185` (yellow marker) | `#FFE58A` |
-| Highlighter wash 2 | `#B8F0D2` (mint marker) | `#C7E8FF` (sky marker) |
-| Accent pen ink | `#D94E3B` (red correction pen) or `#2B5CD9` (blue ballpoint) | `#D94E3B` |
+| Option | Ground | Ink / Stroke | Primary Accent | Wash / Highlight |
+| :--- | :--- | :--- | :--- | :--- |
+| **Chalkboard** | `#20332C` (deep slate green) | `#F4F2EA` (chalk white) | `#F2C94C` (chalk yellow) | `#3A5449` |
+| **Blueprint** | `#163A5F` (drafting blue) | `#F2F6FA` (white ink) | `#FF9F43` (amber pencil) | `#23507E` |
+| **Graph Sheet** | `#F7FAFC` (cool crisp white) | `#1B2430` (ballpoint ink) | `#2B5CD9` (blue bic) | `#D8ECFF` |
+| **Warm Sketchbook** | `#FFFDF6` (paper cream) | `#1E1E1C` (graphite) | `#D94E3B` (red pen) | `#FFF185` (verify dark ink) |
 
-Use highlighter colors as **offset swipes under key words** (via `background: linear-gradient(transparent 55%, #FFF185 55%)` or SVG brush highlight) rather than heavy full-page color blocks.
+Use highlighter colors as **offset swipes under key words** (via `background: linear-gradient(transparent 55%, ... 55%)` or SVG brush highlight) rather than heavy full-page color blocks.
 
 ---
 

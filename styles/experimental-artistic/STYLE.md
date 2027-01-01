@@ -31,7 +31,7 @@ Visual identity pillars:
 
 ## 4. Typography
 
-- **Primary voice:** Choose an unapologetically distinctive typeface—expressive variable sans/serif (`Syne`, `Fraunces`, `Instrument Serif`, `Bricolage Grotesque`, `Space Grotesk`) with bold experimentation:
+- **Primary voice:** Choose an unapologetically distinctive typeface—expressive variable sans/serif (`Syne`, `Gloock`, `Instrument Serif`, `Bricolage Grotesque`, `Space Grotesk`) with bold experimentation:
   - Ultra-dramatic size contrast (`clamp(3.5rem, 13vw, 11rem)` display vs. `0.8125rem` crisp caption).
   - Controlled mixed styles inside a single headline (e.g., bold upright noun paired with delicate italic verb).
   - Occasional vertical edge captions (`writing-mode: vertical-rl`) strictly for decorative index labels or dates—never for body paragraphs.

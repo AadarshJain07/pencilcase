@@ -31,27 +31,23 @@ Visual identity pillars:
 
 ## 4. Typography
 
-- **Story & display headings:** Warm, timeless literary serif (`Fraunces`, `Lora`, `EB Garamond`, `Cormorant`, or `Crimson Pro`) with expressive optical sizing and soft italic subheadings.
+- **Story & display headings:** Warm, timeless literary serif (`Libre Baskerville`, `Lora`, `EB Garamond`, `Cormorant`, or `Crimson Pro`) with expressive optical sizing and soft italic subheadings.
 - **Body narrative:** Legible book serif (`Source Serif 4`, `Literata`, `Lora`) at `1.0625rem–1.1875rem`, `line-height: 1.7`.
-- **UI controls / metadata:** Friendly humanist sans (`DM Sans`, `Nunito Sans`, `Plus Jakarta Sans`) in small caps or gentle tracking (`0.05em`) so buttons and menus remain instantly clear.
+- **UI controls / metadata:** Friendly humanist sans (`Cabin`, `Nunito Sans`, `Figtree`) in small caps or gentle tracking (`0.05em`) so buttons and menus remain instantly clear.
 - Use **decorated drop caps**, small centered **chapter glyphs** (`✦`, `❦`, custom leaf/star SVG), and balanced centered epigraphs where appropriate.
 
 ---
 
 ## 5. Color & Surface System
 
-Draw harmonies from **gouache paint, linen bindings, and golden-hour light**:
+**Take colours from the story's setting and time of day first** (ocean depths, snowy pine forest, desert dusk, sunlit orchard). Keep hues slightly **desaturated and earth-grounded** like gouache on paper:
 
-| Role | Daylight Meadow (Example) | Twilight / Lantern (Example) |
-| :--- | :--- | :--- |
-| Parchment surface | `#FAF4E6` (warm cream) | `#1B2430` (midnight indigo) |
-| Elevated plate | `#F2E9D4` (aged linen) | `#253242` |
-| Ink / text | `#2A231E` (deep sepia-charcoal) | `#F6ECDA` (candlelight cream) |
-| Muted ink | `#5C5147` (≥ 4.5:1) | `#C2B9AA` |
-| Border / frame | `#C9B89A` (double-rule gold/sand) | `#495A6F` |
-| Story accents | Sage `#4E6E58`, Marigold `#D4932A`, Terracotta `#B85A43` | Amber `#E6A94B`, Slate Blue `#6C91B8`, Rose `#C97A7E` |
-
-Keep hues slightly **desaturated and earth-grounded** so the palette reads like pigment on paper rather than digital neon.
+| Option | World Surface | Primary Ink | Accent 1 | Accent 2 |
+| :--- | :--- | :--- | :--- | :--- |
+| **Twilight Lantern** | `#1B2430` (midnight indigo) | `#F6ECDA` (candlelight) | `#E6A94B` (amber) | `#6C91B8` (slate blue) |
+| **Winter Pines** | `#EEF3F5` (frost white) | `#1B2B2E` (pine slate) | `#B84A39` (mitten red) | `#5A7D7C` (spruce) |
+| **Deep Sea** | `#0F2A36` (abyss teal) | `#EBF3F5` (sea foam) | `#E59866` (coral) | `#6FA8B5` (shallows) |
+| **Sunlit Meadow** | `#FAF4E6` (linen cream) | `#2A231E` (sepia ink) | `#4E6E58` (sage) | `#D4932A` (marigold) |
 
 ---
 

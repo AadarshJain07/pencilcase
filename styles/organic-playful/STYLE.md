@@ -31,27 +31,22 @@ Visual identity pillars:
 
 ## 4. Typography
 
-- **Display:** Friendly, slightly chunky soft serif (`Fraunces`, `Recoleta`-like, `Cooper` warmth) **or** rounded geometric/humanist sans (`Plus Jakarta Sans`, `Bricolage Grotesque`, `Fredoka`, `Outfit`) set at bold/extrabold weights with friendly tight tracking (`-0.025em`) and buoyant `line-height: 1.0–1.08`.
-- **Body:** Crisp, welcoming humanist sans (`DM Sans`, `Plus Jakarta Sans`, `Nunito Sans`) at `1rem–1.0625rem` with comfortable `line-height: 1.6`.
+- **Display:** Friendly, slightly chunky soft serif (`Young Serif`, `Recoleta`-like, `Cooper` warmth) **or** rounded geometric/humanist sans (`Bricolage Grotesque`, `Fredoka`, `Outfit`, `Plus Jakarta Sans`) set at bold/extrabold weights with friendly tight tracking (`-0.025em`) and buoyant `line-height: 1.0–1.08`.
+- **Body:** Crisp, welcoming humanist sans (`Figtree`, `Nunito Sans`, `Cabin`) at `1rem–1.0625rem` with comfortable `line-height: 1.6`.
 - **Tags & kickers:** Playful small pill labels (`border-radius: 999px`) with uppercase or title-case bold sans and generous horizontal padding.
 
 ---
 
 ## 5. Color & Surface System
 
-Swap sterile white + tech purple for **tactile, sunlit, edible pigments**:
+**Take colours from the subject first** (citrus for a juice bar, pond blue and reed green for outdoor gear, plum and coral for a podcast). Choose **one base + one dominant hue + 1–2 punch accents** from starting directions like these:
 
-| Role | Default Palette | Notes |
-| :--- | :--- | :--- |
-| Base canvas | `#FCF9F2` (warm oat cream) | Friendly alternative to harsh `#FFFFFF` |
-| Elevated card | `#FFFFFF` or `#F4EFE4` | Soft tonal lift, minimal/no heavy drop shadows |
-| Primary ink | `#23201C` (deep espresso) | Warmer and friendlier than `#000000` |
-| Secondary ink | `#595248` (≥ 4.5:1) | Always legible on cream |
-| Primary color block | Sage/Matcha `#C9DFC0` or Sky `#CBE4F9` | Grounded with `#23201C` ink |
-| Vibrant punch accent | Tangerine `#E86F38`, Berry `#B84A62`, or Cobalt `#2F5EE5` | Verify `≥ 4.5:1` with white or dark ink |
-| Warm highlight | Butter `#F9E48C` | Always pair with `#23201C` dark ink |
-
-**Golden rule:** Pick **one base + one dominant hue + 1–2 joyful secondary accents** per page so the palette stays curated, not chaotic.
+| Option | Base Canvas | Primary Ink | Dominant Block | Punch Accent |
+| :--- | :--- | :--- | :--- | :--- |
+| **Botanical Garden** | `#F2F7F0` (mint-tinted white) | `#1A2B20` | `#B8DCBE` (fern) | `#D95D39` (terracotta) |
+| **Coastal Sky** | `#F4F9FD` (crisp cloud) | `#172536` | `#BFE0F7` (cerulean tint) | `#E06C2F` (life-buoy orange) |
+| **Berry & Fig** | `#FAF4F6` (soft blush-white) | `#281822` | `#EED6E0` (muted rose) | `#4F2D7F` (plum) |
+| **Sunlit Citrus** | `#FCF9F2` (oat cream) | `#23201C` | `#F9E48C` (butter, dark ink) | `#2F5EE5` (cobalt) |
 
 ---
 

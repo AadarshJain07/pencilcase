@@ -2,6 +2,8 @@
 
 Illustrations and visual assets only elevate a website when they share **one unified visual medium** with the typography, grid, and palette. Mixing uncoordinated stock vectors ruins credibility instantly.
 
+> **No photos available?** See [svg-and-css-art.md](svg-and-css-art.md) for drawing the subject cleanly in inline SVG or pure CSS instead of leaving empty placeholder boxes.
+
 ---
 
 ## Style-Matched Visual Media

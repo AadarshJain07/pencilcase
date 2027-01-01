@@ -2,7 +2,7 @@
 
 Practical motion and interaction guidance grounded in physical metaphors, **restraint**, keyboard/touch accessibility, and `prefers-reduced-motion`.
 
-> **Core rule:** Never force unnecessary animation into every project. Confident stillness beats repetitive fade-up and bouncy hover soup.
+> **Core rule:** Skip decorative animation soup—put your effort into **one signature interaction tied to the subject** (for example: a ceramic mug glaze previewer, a hover-reveal exhibition index, a playable bedtime audio sample, or a live filterable tool-shed board). Everything else stays calm and fast.
 
 ---
 
