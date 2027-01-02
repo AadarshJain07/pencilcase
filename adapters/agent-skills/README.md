@@ -2,7 +2,7 @@
 
 - **Status:** `implemented` (adapter file provided; manual copy/symlink setup required)
 - **Format:** [Agent Skills Open Standard](https://agentskills.io) (`SKILL.md` with YAML frontmatter + supporting directories)
-- **Adapter file:** [SKILL.md](SKILL.md) (canonical full entry point: [../../core/SKILL.md](../../core/SKILL.md))
+- **Adapter file:** [SKILL.md](SKILL.md) (canonical full entry point: [../../core/WORKFLOW.md](../../core/WORKFLOW.md))
 
 ---
 

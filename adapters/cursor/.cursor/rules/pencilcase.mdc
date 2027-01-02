@@ -12,13 +12,13 @@ Canonical knowledge root: `<PENCILCASE_PATH>` (e.g., `./pencilcase` or `~/.penci
 
 ## Required Steps (Load On Demand)
 
-1. Read `<PENCILCASE_PATH>/core/SKILL.md` and `<PENCILCASE_PATH>/core/PHILOSOPHY.md`.
+1. Read `<PENCILCASE_PATH>/core/WORKFLOW.md` and `<PENCILCASE_PATH>/core/PHILOSOPHY.md`.
 2. Respect the operating mode in `<PENCILCASE_PATH>/intelligence/USER_MODES.md` — never override explicit user style choices without a clear accessibility/usability reason.
 3. Analyse the project with `<PENCILCASE_PATH>/intelligence/PROJECT_ANALYSIS.md` (9 dimensions).
 4. Select one Primary style (and optional bounded Secondary style) using `<PENCILCASE_PATH>/intelligence/SELECTION_FRAMEWORK.md` and `<PENCILCASE_PATH>/intelligence/COMBINATION_MATRIX.md`.
 5. Load **only** the selected `<PENCILCASE_PATH>/styles/<slug>/STYLE.md` (do not read all 12 styles into context).
 6. Use `<PENCILCASE_PATH>/references/components/` and `<PENCILCASE_PATH>/references/interactions/` to adapt UI elements to the chosen style without unnecessary animation.
-7. Audit output against `<PENCILCASE_PATH>/core/ANTI_GENERIC.md` and `<PENCILCASE_PATH>/core/QA_CHECKLIST.md`.
+7. Audit output against `<PENCILCASE_PATH>/core/QUALITY_CONTROL.md`.
 
 ## Guardrails
 

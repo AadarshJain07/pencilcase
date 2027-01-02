@@ -8,13 +8,13 @@ Canonical knowledge root: `<PENCILCASE_PATH>` (e.g., `./pencilcase` or `~/.penci
 
 Load only the files relevant to the current task to stay within context limits:
 
-1. Read `<PENCILCASE_PATH>/core/SKILL.md` and `<PENCILCASE_PATH>/core/PHILOSOPHY.md`.
+1. Read `<PENCILCASE_PATH>/core/WORKFLOW.md` and `<PENCILCASE_PATH>/core/PHILOSOPHY.md`.
 2. Check `<PENCILCASE_PATH>/intelligence/USER_MODES.md` — never override explicit user style choices without a concrete reason.
 3. Run the 9-dimension analysis in `<PENCILCASE_PATH>/intelligence/PROJECT_ANALYSIS.md`.
 4. Select a Primary style (and optional bounded Secondary style) via `<PENCILCASE_PATH>/intelligence/SELECTION_FRAMEWORK.md` and `<PENCILCASE_PATH>/intelligence/COMBINATION_MATRIX.md`.
 5. Load **only** the chosen `<PENCILCASE_PATH>/styles/<slug>/STYLE.md`.
 6. Adapt components & motion using `<PENCILCASE_PATH>/references/components/` and `<PENCILCASE_PATH>/references/interactions/`.
-7. Verify against `<PENCILCASE_PATH>/core/ANTI_GENERIC.md` and `<PENCILCASE_PATH>/core/QA_CHECKLIST.md`.
+7. Verify against `<PENCILCASE_PATH>/core/QUALITY_CONTROL.md`.
 
 ## Guardrails
 
