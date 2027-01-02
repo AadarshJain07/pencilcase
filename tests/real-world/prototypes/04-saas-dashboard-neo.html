@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RelayOps — Cluster Console</title>
+  <style>
+    :root {
+      --bg: #0c0f12;
+      --surface: #13181e;
+      --surface-2: #192028;
+      --line: #25303b;
+      --ink: #ecf1f6;
+      --muted: #93a3b3;
+      --signal: #38d6ff;
+      --ok: #5be49b;
+      --warn: #ffb84d;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 0.9375rem;
+      line-height: 1.45;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+    .shell {
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr);
+      min-height: 100vh;
+    }
+    aside {
+      border-right: 1px solid var(--line);
+      background: var(--surface);
+      padding: 20px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .logo { font-weight: 700; letter-spacing: -0.02em; display: flex; align-items: center; gap: 8px; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ok); display: inline-block; }
+    aside nav { display: flex; flex-direction: column; gap: 4px; }
+    aside nav a {
+      text-decoration: none;
+      color: var(--muted);
+      padding: 10px 12px;
+      border-left: 2px solid transparent;
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      font-size: 0.875rem;
+    }
+    aside nav a:hover { color: var(--ink); background: var(--surface-2); }
+    aside nav a[aria-current="page"] { color: var(--ink); border-left-color: var(--signal); background: var(--surface-2); }
+    aside nav a:focus-visible, button:focus-visible { outline: 2px solid var(--signal); outline-offset: -2px; }
+
+    main { padding: 24px clamp(16px, 3vw, 36px); max-width: 1280px; }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    h1 { margin: 0; font-size: 1.375rem; letter-spacing: -0.02em; }
+    .sub { margin: 2px 0 0; color: var(--muted); font-size: 0.8125rem; }
+    .btn {
+      background: var(--signal);
+      color: #081218;
+      border: 1px solid var(--signal);
+      padding: 10px 16px;
+      font-weight: 600;
+      font-size: 0.875rem;
+      cursor: pointer;
+      min-height: 44px;
+      border-radius: 2px;
+    }
+    .btn:hover { background: #6ce2ff; }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      margin-block: 24px;
+    }
+    .kpi { background: var(--surface); padding: 18px 20px; }
+    .kpi-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+    .kpi-value { font-size: 1.75rem; font-weight: 600; margin: 6px 0 4px; }
+    .kpi-delta { font-size: 0.8125rem; color: var(--ok); }
+    .kpi-delta.warn { color: var(--warn); }
+
+    .table-wrap { border: 1px solid var(--line); background: var(--surface); overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; min-width: 560px; }
+    caption {
+      text-align: left;
+      padding: 14px 18px;
+      font-size: 0.8125rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      border-bottom: 1px solid var(--line);
+    }
+    th, td { padding: 12px 18px; text-align: left; border-bottom: 1px solid var(--line); font-size: 0.875rem; }
+    th { color: var(--muted); font-weight: 500; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--surface-2); }
+    .status { display: inline-flex; align-items: center; gap: 6px; font-size: 0.8125rem; }
+    .status .dot.warn { background: var(--warn); }
+
+    @media (max-width: 900px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .shell { grid-template-columns: 1fr; }
+      aside { border-right: none; border-bottom: 1px solid var(--line); padding: 14px 16px; gap: 12px; }
+      aside nav { flex-direction: row; overflow-x: auto; }
+      aside nav a { border-left: none; border-bottom: 2px solid transparent; white-space: nowrap; }
+      aside nav a[aria-current="page"] { border-bottom-color: var(--signal); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <aside>
+      <div class="logo"><span class="dot" aria-hidden="true"></span> RelayOps</div>
+      <nav aria-label="Workspace">
+        <a href="#overview" aria-current="page">Overview</a>
+        <a href="#queues">Queues</a>
+        <a href="#workers">Workers</a>
+        <a href="#alerts">Alerts</a>
+      </nav>
+    </aside>
+
+    <main id="overview">
+      <div class="topbar">
+        <div>
+          <h1>eu-central-1 · Production Cluster</h1>
+          <p class="sub mono">Last synced 14:22:08 UTC · 3 healthy zones</p>
+        </div>
+        <button class="btn" type="button">+ Deploy Worker</button>
+      </div>
+
+      <section class="kpi-grid" aria-label="Key metrics">
+        <div class="kpi">
+          <div class="kpi-label mono">P99 Latency</div>
+          <div class="kpi-value mono">18.4 ms</div>
+          <div class="kpi-delta mono">-2.1 ms vs 1h</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label mono">Throughput</div>
+          <div class="kpi-value mono">42.6k/s</div>
+          <div class="kpi-delta mono">+4.8%</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label mono">Queue Depth</div>
+          <div class="kpi-value mono">312</div>
+          <div class="kpi-delta warn mono">Elevated</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label mono">Error Rate</div>
+          <div class="kpi-value mono">0.03%</div>
+          <div class="kpi-delta mono">Within SLO</div>
+        </div>
+      </section>
+
+      <div id="queues" class="table-wrap">
+        <table>
+          <caption class="mono">Active Worker Pools</caption>
+          <thead>
+            <tr>
+              <th scope="col">Pool</th>
+              <th scope="col">Status</th>
+              <th scope="col">Nodes</th>
+              <th scope="col">Latency</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="mono">ingest-primary</td>
+              <td><span class="status"><span class="dot" aria-hidden="true"></span>Healthy</span></td>
+              <td class="mono">24 / 24</td>
+              <td class="mono">11.2 ms</td>
+            </tr>
+            <tr>
+              <td class="mono">billing-webhooks</td>
+              <td><span class="status"><span class="dot warn" aria-hidden="true"></span>Backlog</span></td>
+              <td class="mono">8 / 10</td>
+              <td class="mono">42.8 ms</td>
+            </tr>
+            <tr>
+              <td class="mono">media-transcode</td>
+              <td><span class="status"><span class="dot" aria-hidden="true"></span>Healthy</span></td>
+              <td class="mono">16 / 16</td>
+              <td class="mono">26.5 ms</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

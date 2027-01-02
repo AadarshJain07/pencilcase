@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Greenblock — Local Tool Library &amp; Garden Hub</title>
+  <style>
+    :root {
+      --cream: #fcf9f2;
+      --card: #f3ede0;
+      --sage: #cde2c4;
+      --butter: #f8e590;
+      --ink: #23201c;
+      --muted: #564f45;
+      --accent: #c44f27;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 1rem;
+      line-height: 1.55;
+      overflow-x: clip;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding-inline: clamp(16px, 4vw, 40px); }
+    header { padding-block: 18px; }
+    .pill-nav {
+      background: #ffffff;
+      border: 1px solid #e4dccd;
+      border-radius: 999px;
+      padding: 8px 12px 8px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand { font-weight: 800; letter-spacing: -0.02em; }
+    nav { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+    nav a { color: var(--ink); text-decoration: none; font-size: 0.9375rem; padding: 8px 4px; }
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--ink);
+      color: var(--cream);
+      border-radius: 999px;
+      padding: 12px 22px;
+      min-height: 44px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 240ms cubic-bezier(0.34, 1.45, 0.64, 1);
+    }
+    .btn-pill:hover { transform: scale(1.03); }
+    .btn-pill.accent { background: var(--accent); color: #fffaf4; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: clamp(28px, 5vw, 56px);
+      padding-block: clamp(32px, 6vw, 72px);
+      align-items: center;
+    }
+    .tag {
+      display: inline-block;
+      background: var(--butter);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    h1 { margin: 0 0 16px; font-size: clamp(2.25rem, 5.5vw, 4rem); line-height: 1.04; letter-spacing: -0.03em; }
+    .hero p { margin: 0 0 24px; color: var(--muted); max-width: 44ch; font-size: 1.0625rem; }
+    .arch-card {
+      background: var(--sage);
+      border-radius: 999px 999px 28px 28px;
+      min-height: 300px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 40px 28px;
+      font-weight: 600;
+    }
+
+    .board {
+      padding-block: clamp(32px, 6vw, 64px);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: 24px;
+    }
+    .stub {
+      background: var(--card);
+      border-radius: 24px;
+      padding: 24px;
+      border: 1.5px solid #e0d6c4;
+      position: relative;
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .stub.tilted { transform: rotate(-1.5deg); background: #fffdf7; box-shadow: 2px 3px 0 rgba(35, 32, 28, 0.12); }
+    .stub.tilted:hover { transform: rotate(0deg) translateY(-3px); }
+    .tape {
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      width: 68px;
+      height: 20px;
+      transform: translateX(-50%) rotate(2deg);
+      background: rgba(242, 231, 198, 0.85);
+      pointer-events: none;
+    }
+    .stub h2 { margin: 0 0 8px; font-size: 1.2rem; }
+    .stub p { margin: 0; color: var(--muted); font-size: 0.9375rem; }
+
+    footer {
+      margin-top: 32px;
+      background: var(--ink);
+      color: var(--cream);
+      border-radius: 36px 36px 0 0;
+      padding-block: 36px 40px;
+      font-size: 0.9375rem;
+    }
+    @media (max-width: 768px) {
+      .hero { grid-template-columns: 1fr; }
+      .stub.tilted { transform: rotate(-0.8deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; transform: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="pill-nav">
+      <div class="brand">Greenblock</div>
+      <nav aria-label="Primary">
+        <a href="#board">Events</a>
+        <a href="#tools">Tools</a>
+        <a class="btn-pill" href="#join">Join Free</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <span class="tag">Open Sat &amp; Sun · 10–4</span>
+        <h1 id="hero-title">Borrow tools, swap seeds, meet your neighbors.</h1>
+        <p>A shared shed and weekend hangout run by volunteers on Maple Street. No fees, no fancy apps—just good stuff shared fairly.</p>
+        <a class="btn-pill accent" href="#board">See This Weekend</a>
+      </div>
+      <div class="arch-card">
+        <span>Community garden bed photo<br />(arched mask · warm daylight)</span>
+      </div>
+    </section>
+
+    <section id="board" class="board" aria-label="Community bulletin board">
+      <article class="stub tilted">
+        <span class="tape" aria-hidden="true"></span>
+        <h2>Saturday Bike Fix-It</h2>
+        <p>Bring squeaky brakes or flat tires. Volunteers and wrenches ready from 11:00–2:00.</p>
+      </article>
+      <article id="tools" class="stub">
+        <h2>Tool Shed Catalog</h2>
+        <p>Drills, ladders, sewing machines, and pruning shears available for 7-day neighborhood loans.</p>
+      </article>
+      <article id="join" class="stub tilted">
+        <span class="tape" aria-hidden="true"></span>
+        <h2>Seed &amp; Cutting Swap</h2>
+        <p>Leave a jar of herbs or tomato starts, take something new for your windowsill.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Greenblock Neighborhood Hub · 412 Maple St · Open to everyone</div>
+  </footer>
+</body>
+</html>
