@@ -1,0 +1,28 @@
+name: IDE / Agent Adapter Request
+description: Request or contribute a lightweight adapter for another AI coding tool.
+labels: ["adapter"]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: AI coding tool name
+      placeholder: e.g., Zed, Aider, OpenCode
+    validations:
+      required: true
+  - type: input
+    id: format
+    attributes:
+      label: Official instruction or skill format URL
+      description: Link to documentation showing the tool's real config path, format, and size limits.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Project-level and global installation paths
+    validations:
+      required: true
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Known limitations or context limits

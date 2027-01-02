@@ -27,8 +27,8 @@ Left to default instincts, AI coding agents average the web together and produce
 - **7-Step Style Selection & 6 User Control Modes** — Supports automatic recommendation, explicit user-selected style, multi-style combinations, reference-led builds, redesigns, and refinements without overriding explicit user preferences ([intelligence/SELECTION_FRAMEWORK.md](intelligence/SELECTION_FRAMEWORK.md), [intelligence/USER_MODES.md](intelligence/USER_MODES.md)).
 - **12 Independent Visual Styles (`draft`)** — Each style ships its own `STYLE.md` and schema-validated `style.json` ([styles/README.md](styles/README.md)).
 - **12×12 Directional Compatibility Matrix** — Explicit rules for blending a Primary style (`70–85%`) with a bounded Secondary style (`15–30%`) without creating incoherent "style soup" ([intelligence/COMBINATION_MATRIX.md](intelligence/COMBINATION_MATRIX.md)).
-- **15 Component & Interaction References** — Framework-agnostic guidance for navigation, heroes, typography, sections, cards, buttons, forms, footers, illustrations, backgrounds, responsive layouts, scroll/hover motion, page transitions, and loading states ([references/README.md](references/README.md)).
-- **13-Point Quality Control Framework** — Non-dogmatic design review loop checking generic clichés, spacing, typography, mobile layouts, and WCAG AA accessibility without flattening intentional personality ([core/QUALITY_CONTROL.md](core/QUALITY_CONTROL.md), [core/QA_CHECKLIST.md](core/QA_CHECKLIST.md)).
+- **16 component, SVG/CSS & interaction references** — Framework-agnostic guidance for navigation, heroes, typography, sections, cards, buttons, forms, footers, illustrations, backgrounds, responsive layouts, scroll/hover motion, page transitions, and loading states ([references/README.md](references/README.md)).
+- **13-Point Quality Control Framework** — Non-dogmatic design review loop checking generic clichés, spacing, typography, mobile layouts, and WCAG AA accessibility without flattening intentional personality ([core/QUALITY_CONTROL.md](core/QUALITY_CONTROL.md), [core/QUALITY_CONTROL.md](core/QUALITY_CONTROL.md)).
 - **Zero-Dependency Validator** — `node scripts/validate.mjs` verifies style manifests, 144/144 compatibility matrix parity, adapter canonical references, Windsurf character limits, and relative Markdown links.
 
 ---
@@ -83,7 +83,11 @@ Pencilcase keeps **one canonical source of knowledge** (`core/`, `intelligence/`
 | **Cline** | `.clinerules/*.md` | Project & Global folder | [adapters/cline/](adapters/cline/README.md) |
 | **Codex CLI, Gemini CLI & Other** | `AGENTS.md` | Project root | [adapters/agents-md/](adapters/agents-md/README.md) |
 
-See [adapters/INSTALL.md](adapters/INSTALL.md) for cross-platform macOS/Linux and Windows PowerShell commands.
+See [adapters/INSTALL.md](adapters/INSTALL.md) for manual macOS/Linux and Windows PowerShell commands, or run the one-command installer:
+
+```bash
+node scripts/install.mjs claude --global        # or: antigravity, cursor, windsurf, copilot, cline, agents-md
+```
 
 ---
 
@@ -114,7 +118,7 @@ pencilcase/
 ├── core/            # Canonical SKILL.md, philosophy, QC framework, checklist, anti-generic & a11y rules
 ├── intelligence/    # Project analysis, 7-step selection framework, 12×12 matrix, user modes
 ├── styles/          # Schema, starter template & 12 independent visual style modules
-├── references/      # 11 component/layout + 4 interaction/motion framework-agnostic guides
+├── references/      # 12 component/SVG/layout + 4 interaction/motion framework-agnostic guides
 ├── adapters/        # Lightweight routers & install guides for AI coding environments
 ├── examples/        # 6 worked project directions + 3 cross-style QA walkthroughs
 ├── tests/           # Real-world test report & 4 standalone HTML/CSS prototypes

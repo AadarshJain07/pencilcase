@@ -1,0 +1,27 @@
+name: Bug Report
+description: Report a broken link, inaccurate guideline, validator bug, or adapter issue.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Briefly describe the problem and which file or adapter is affected.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment (if adapter-related)
+      placeholder: e.g., Claude Code, Cursor, Windsurf, OS, Node version
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Output or reproduction steps
+      description: Paste any validator output, broken path, or short prompt that triggered the issue.

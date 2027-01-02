@@ -34,8 +34,8 @@ Because several tools enforce strict context budgets (e.g., Windsurf's ~12k char
 - Never concatenate all 12 styles into a single giant always-on rule file.
 
 ### 3. Strict Frontmatter Hygiene
-In `core/SKILL.md`, top-level YAML frontmatter uses only standard `agentskills.io` fields (`name`, `description`, `license`, `compatibility`, `metadata`). Any tool-specific extensions belong exclusively inside `adapters/`.
+In `core/WORKFLOW.md`, top-level YAML frontmatter uses only standard `agentskills.io` fields (`name`, `description`, `license`, `compatibility`, `metadata`). Any tool-specific extensions belong exclusively inside `adapters/`.
 
 ### 4. Honest Compatibility Status
-- Canonical `core/SKILL.md` follows the open `agentskills.io` schema.
+- Canonical `core/WORKFLOW.md` follows the open `agentskills.io` schema.
 - Lightweight adapter files, installation guides (project-level + global where supported), usage examples, and limitations live under [../adapters/](../adapters/README.md). Every adapter requires **manual copy/symlink setup** (no bundled CLI installer or marketplace package). None break or duplicate the canonical knowledge source.

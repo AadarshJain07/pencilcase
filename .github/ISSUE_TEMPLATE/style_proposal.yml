@@ -1,0 +1,36 @@
+name: New Style Proposal
+description: Propose a new independent visual style module for Pencilcase.
+labels: ["style-proposal"]
+body:
+  - type: input
+    id: style-name
+    attributes:
+      label: Proposed style name & slug
+      placeholder: e.g., Risograph / Zine (risograph-zine)
+    validations:
+      required: true
+  - type: textarea
+    id: identity
+    attributes:
+      label: Visual identity & point of view
+      description: What makes this style structurally distinct from the existing 12 styles (not just different colors or fonts)?
+    validations:
+      required: true
+  - type: textarea
+    id: fit
+    attributes:
+      label: Best use cases / Avoid for
+    validations:
+      required: true
+  - type: textarea
+    id: pairing
+    attributes:
+      label: Compatible existing styles (optional)
+      placeholder: e.g., pairs well with editorial-magazine, doodle-hand-drawn
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Schema checklist
+      options:
+        - label: I reviewed styles/SCHEMA.md and confirmed this does not duplicate an existing style.
+          required: true

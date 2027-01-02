@@ -11,8 +11,8 @@ Goal: Establish a clean, platform-independent, modular architecture before writi
 - [x] Research AI coding agent instruction & skill formats
 - [x] Create modular repository structure
 - [x] Write main [README.md](../README.md) and [CONTRIBUTING.md](../CONTRIBUTING.md)
-- [x] Write core design philosophy ([core/PHILOSOPHY.md](../core/PHILOSOPHY.md)) and canonical [core/SKILL.md](../core/SKILL.md)
-- [x] Scaffold foundational `ANTI_GENERIC.md`, `ACCESSIBILITY_RESPONSIVE.md`, and `QA_CHECKLIST.md`
+- [x] Write core design philosophy ([core/PHILOSOPHY.md](../core/PHILOSOPHY.md)) and canonical [core/WORKFLOW.md](../core/WORKFLOW.md)
+- [x] Scaffold foundational `QUALITY_CONTROL.md`, `ACCESSIBILITY_RESPONSIVE.md`, and `QUALITY_CONTROL.md`
 - [x] Define standard style module schema ([styles/SCHEMA.md](../styles/SCHEMA.md)) and starter template ([styles/\_template/](../styles/_template/))
 - [x] Scaffold independent directories for all 12 initial visual styles (`status: planned`)
 - [x] Define design intelligence architecture ([intelligence/](../intelligence/README.md))
@@ -41,7 +41,7 @@ Goal: Turn the style library into a cohesive creative-director workflow.
 - [x] Populate the 12×12 directional style compatibility matrix in `intelligence/COMBINATION_MATRIX.md`
 - [x] Expand `intelligence/SELECTION_FRAMEWORK.md` with the 7-step selection process & build-brief template
 - [x] Define 6 user control modes and explicit-preference policy (`intelligence/USER_MODES.md`)
-- [x] Update `core/SKILL.md` with the end-to-end intelligence workflow
+- [x] Update `core/WORKFLOW.md` with the end-to-end intelligence workflow
 - [x] Add 6 worked project examples testing diverse project types and modes in `examples/`
 
 ---
@@ -77,8 +77,8 @@ Goal: Package lightweight adapters referencing one canonical source of design kn
 Goal: Give coding agents a structured, non-dogmatic review loop to catch generic patterns and execution defects across any style.
 
 - [x] Define 13-check quality-control framework, severity model & 7-step validation process (`core/QUALITY_CONTROL.md`)
-- [x] Upgrade practical design review checklist (`core/QA_CHECKLIST.md`)
-- [x] Integrate quality control directly into `core/SKILL.md`
+- [x] Upgrade practical design review checklist (`core/QUALITY_CONTROL.md`)
+- [x] Integrate quality control directly into `core/WORKFLOW.md`
 - [x] Test framework across 3 contrasting styles in `examples/qa-reviews/`
 - [x] Zero-dependency repository validator (`scripts/validate.mjs`)
 
@@ -108,7 +108,8 @@ Goal: Prepare Pencilcase for its first public GitHub release with honest docs, c
 
 ## Post-Release (`v0.2.0` → `v1.0.0`) *(Planned)*
 
-- Promote `draft` styles to `stable` after hands-on testing inside each target IDE
-- Add community-contributed styles beyond the initial 12
-- Optional browser-based visual/contrast audit tooling for prototypes
-- Optional lightweight install script (zero external dependencies)
+- Publish a real 10-prompt **with-and-without** comparison using the same model (including prompts where Pencilcase lost)
+- Run hands-on testing inside Antigravity, Claude Code, and Cursor; promote tested styles from `draft` to `stable`
+- Gather feedback from 5 external builders using Pencilcase on real sites and fix friction points
+- Tag versioned releases so people can update cleanly
+- Add new styles only *after* existing 12 styles are battle-tested (no 13th style yet)

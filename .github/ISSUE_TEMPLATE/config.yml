@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Style Module Schema
+    url: https://github.com/AadarshJain07/pencilcase/blob/main/styles/SCHEMA.md
+    about: Read the required style.json and STYLE.md structure before proposing a new style.
+  - name: Installation Guide
+    url: https://github.com/AadarshJain07/pencilcase/blob/main/adapters/INSTALL.md
+    about: Cross-platform setup instructions for supported AI coding environments.
